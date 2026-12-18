@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>기수별 기록과 후기 · 세트렝스 SETRENGTH</title>
+<meta name="description" content="세트렝스 2기·3기·6기·7기 수강생의 종목별 기록 변화와 수료 설문 답변을 기수별로 모았습니다.">
+<link rel="icon" href="assets/logo.png">
+<style>
+@font-face{font-family:'MaruBuri';font-weight:300;font-display:swap;src:url(assets/fonts/MaruBuri-Light.woff2) format('woff2')}
+@font-face{font-family:'MaruBuri';font-weight:400;font-display:swap;src:url(assets/fonts/MaruBuri-Regular.woff2) format('woff2')}
+@font-face{font-family:'MaruBuri';font-weight:600;font-display:swap;src:url(assets/fonts/MaruBuri-SemiBold.woff2) format('woff2')}
+@font-face{font-family:'MaruBuri';font-weight:700;font-display:swap;src:url(assets/fonts/MaruBuri-Bold.woff2) format('woff2')}
+</style>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="세트렝스 SETRENGTH">
+<meta property="og:title" content="세트렝스 · 기수별 기록과 후기">
+<meta property="og:description" content="먼저 해 본 사람들의 10주를 모았습니다.">
+<meta property="og:image" content="https://setrength.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b0b0a; --ink2:#141412; --line:#262521; --line2:#3a3832;
+  --paper:#ebe6da; --soft:#c9c3b5; --mute:#8a8578; --seal:#d93a1c;
+  --serif:"MaruBuri",serif; --sans:"Pretendard Variable",Pretendard,system-ui,sans-serif;
+  --pad:clamp(20px,5vw,80px); --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:var(--sans);font-size:17px;line-height:1.8;-webkit-font-smoothing:antialiased;word-break:keep-all}
+a{color:inherit}
+h1,h2,h3{font-weight:inherit}
+.mono{font-size:13.5px;color:var(--mute);line-height:1.6;font-variant-numeric:tabular-nums}
+.wrap{max-width:1360px;margin:0 auto;padding:0 var(--pad)}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:28px;min-height:56px;padding:0 24px;font-weight:600;font-size:15.5px;text-decoration:none;border:1px solid var(--paper);background:var(--paper);color:var(--ink);transition:background .3s,color .3s}
+.btn:hover{background:transparent;color:var(--paper)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--seal);outline-offset:3px}
+
+header{display:flex;justify-content:space-between;align-items:center;padding:26px var(--pad)}
+header img{width:40px;display:block}
+header a.back{text-decoration:none;color:var(--soft)}
+header a.back:hover{color:var(--paper)}
+
+.top{padding-top:clamp(60px,9vw,130px);padding-bottom:clamp(48px,6vw,80px)}
+.top h1{font-family:var(--serif);font-weight:600;font-size:clamp(40px,5.6vw,88px);line-height:1.14;letter-spacing:-.035em;margin:20px 0 28px}
+.top p{color:var(--soft);max-width:34em}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:44px}
+.jump a{min-height:48px;display:inline-flex;align-items:center;padding:0 22px;border:1px solid var(--line2);text-decoration:none;font-family:var(--serif);font-weight:700;font-size:18px;transition:border-color .3s}
+.jump a:hover{border-color:var(--paper)}
+
+.sec{display:grid;grid-template-columns:minmax(160px,3fr) 9fr;gap:clamp(24px,4vw,64px);padding:28px 0 clamp(90px,10vw,150px);border-top:1px solid var(--line);scroll-margin-top:16px}
+.sec>.label{position:sticky;top:28px;align-self:start}
+.qhead+.quotes{margin-top:0}
+.sec>.label .gen{font-family:var(--serif);font-weight:700;font-size:clamp(40px,4vw,60px);line-height:1;color:var(--seal);letter-spacing:-.03em}
+.sec>.label .mono{margin-top:14px}
+h2.t{font-family:var(--serif);font-weight:600;font-size:clamp(28px,3.2vw,46px);line-height:1.26;letter-spacing:-.025em;margin-bottom:22px}
+.lede{color:var(--soft);max-width:34em;margin-bottom:44px}
+.sum{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid var(--paper);margin-bottom:28px}
+.sum div{padding:22px 32px 22px 0;margin-right:32px}
+.sum div+div{padding-left:32px;border-left:1px solid var(--line);margin-right:0}
+.sum strong{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(34px,3.4vw,48px);line-height:1;color:var(--seal);letter-spacing:-.03em;margin-bottom:10px}
+
+/* 사람별 종목 기록 */
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));padding:1px 0 0 1px}
+.person{border:1px solid var(--line);margin:-1px 0 0 -1px;padding:24px 22px 18px}
+.person h3{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--serif);font-weight:700;font-size:22px;margin-bottom:12px}
+.person h3 span{font-family:var(--sans);font-weight:600;font-size:14px;color:var(--seal)}
+.lift{display:grid;grid-template-columns:1fr auto 52px;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid var(--line);font-size:15px;font-variant-numeric:tabular-nums}
+.lift .n{color:var(--mute);font-size:14px}
+.lift .v{color:var(--soft)}
+.lift .d{text-align:right;font-weight:600;color:var(--paper)}
+.lift .d.up{color:var(--seal)}
+.morebtn{display:none}
+.note{margin-top:20px;font-size:13.5px;color:var(--mute);max-width:46em}
+
+/* 후기 */
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);column-gap:clamp(28px,4vw,64px);margin-top:64px}
+.quotes:first-child{margin-top:0}
+.quotes figure{padding:30px 0 34px;border-top:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.quotes blockquote{font-family:var(--serif);font-weight:400;font-size:18px;line-height:1.78}
+.quotes blockquote::before{content:"“";display:block;font-size:40px;line-height:.6;color:var(--seal);margin-bottom:14px}
+.quotes figcaption{font-size:13.5px;color:var(--mute)}
+.qhead{font-size:13.5px;color:var(--seal);font-weight:600;margin:56px 0 4px}
+
+.end{border-top:1px solid var(--line);padding:clamp(80px,10vw,140px) 0}
+.end h2{font-family:var(--serif);font-weight:600;font-size:clamp(30px,4vw,60px);line-height:1.18;letter-spacing:-.03em;margin-bottom:40px}
+.end h2 span{color:var(--seal)}
+.end .links{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+.end .links a.plain{color:var(--soft);text-decoration:none}
+.end .links a.plain:hover{color:var(--paper)}
+
+.rv{opacity:0;transform:translateY(20px);transition:opacity .9s ease,transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (max-width:860px){
+  body{font-size:16px}
+  .sec{grid-template-columns:1fr;gap:20px;padding-top:24px}
+  .sec>.label{position:static}
+  .sec>.label{display:flex;align-items:baseline;gap:16px}
+  .sec>.label .mono{margin-top:0}
+  .quotes{grid-template-columns:1fr}
+  .sum div,.sum div+div{padding:18px 20px 18px 0;margin-right:20px}
+  .sum div+div{padding-left:20px}
+  .btn{width:100%}
+  .people.fold .person:nth-child(n+3){display:none}
+  .morebtn{display:flex;width:100%;min-height:48px;align-items:center;justify-content:center;gap:10px;margin-top:-1px;background:none;border:1px solid var(--line);color:var(--paper);font:600 15px var(--sans);cursor:pointer}
+  .morebtn span{color:var(--seal)}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" aria-label="세트렝스 첫 페이지로"><img src="assets/logo.png" alt="세트렝스 로고 弱罪懶死"></a>
+  <a class="back mono" href="index.html">← 첫 페이지로</a>
+</header>
+
+<main>
+<section class="top wrap">
+  <p class="mono">기수별 기록과 후기</p>
+  <h1>먼저 해 본 사람들의<br>10주를 모았습니다</h1>
+  <p>수강생이 직접 적어 낸 종목별 기록과 수료 설문 답변입니다. 재수강한 분이 있어 기수끼리 숫자를 합치지 않고, 기수마다 따로 실었습니다.</p>
+  <nav class="jump" aria-label="기수 바로 가기"><a href="#g7">7기</a><a href="#g6">6기</a><a href="#g3">3기</a><a href="#g2">2기</a></nav>
+</section>
+
+<div class="wrap">
+  <section class="sec" id="g7">
+    <div class="label"><p class="gen">7기</p><p class="mono">다섯 명 · 종목별 기록</p></div>
+    <div>
+      <h2 class="t rv">네 종목 모두,<br>다섯 명 모두 올랐습니다</h2>
+      <div class="sum rv">
+        <div><strong>+111.4</strong><p class="mono">3대 합계 평균 (lb)</p></div>
+        <div><strong>+129.6</strong><p class="mono">숄더프레스까지 네 종목 평균 (lb)</p></div>
+      </div>
+      <div class="people rv" data-gen="g7"></div>
+      <p class="note">10주 시작과 끝에 잰 기록입니다. 3대 합계는 스쿼트·벤치프레스·데드리프트를 더한 값입니다.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="g6">
+    <div class="label"><p class="gen">6기</p><p class="mono">일곱 명 · 기록과 설문</p></div>
+    <div>
+      <h2 class="t rv">일곱 명 모두<br>5점을 주셨습니다</h2>
+      <div class="sum rv">
+        <div><strong>5.0</strong><p class="mono">프로그램 만족도 (일곱 명 평균)</p></div>
+        <div><strong>5 / 7</strong><p class="mono">기록을 적어 주신 분</p></div>
+      </div>
+      <div class="people rv" data-gen="g6"></div>
+      <p class="note">설문에 본인이 적은 그대로 옮겼습니다. A님은 늘어난 무게만 적으셨고, D님 벤치프레스는 시작 기록이 없어 비교하지 않았습니다.</p>
+
+      <p class="qhead">달라진 점</p>
+      <div class="quotes">
+        <figure class="rv"><blockquote>근성장, 스트렝스 등 모든 점에서 긍정적인 성장이 있었고, 따라가는 과정에서 꾸준함의 중요성도 다시 한번 배웠습니다. 하라는 것만 다 해도 무조건 느니까, 혼자 하기 어려운 저에겐 나침반 같은 수업이었습니다.</blockquote><figcaption>6기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>기본적으로 전반적인 근력이 상승되었습니다. 이에 따라 역도 및 짐네 등의 동작을 할 때 기술을 뒷받침할 힘이 더욱 생겨 동작들이 더 수월해진 듯합니다.</blockquote><figcaption>6기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>수업 시간 내의 운동들은 특히나 저한테 약점이었던 근지구력 향상에 도움이 많이 된 것 같아 와드에서 쉬는 시간을 줄여 준 듯합니다.</blockquote><figcaption>6기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>개개인 신체적 부분에 맞는 기본적인 자세, 포인트를 정확히 티칭해 주셔서 맞춤 교정 받아서 좋았습니다! … 자세가 좋아지다 보니 바디 밸런스가 좋아졌고, 크로스핏 능력치 대폭 상승했습니다.</blockquote><figcaption>6기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>스트렝스 무게가 많이 늘었다. 종종 WOD의 RxD가 할 만해졌다.</blockquote><figcaption>6기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>디테일하고 딥한 향상을 원하는 고인물, 본인에게 맞는 자세를 정확히 모르는 초보자 모두에게 유용할 거라 믿어 의심치 않습니다.</blockquote><figcaption>6기 수강생</figcaption></figure>
+      </div>
+
+      <p class="qhead">아프던 곳</p>
+      <div class="quotes">
+        <figure class="rv"><blockquote>근력 강화가 요인일 수도 있지만, 코어 강화가 확실히 도움이 되는 느낌을 받아 허리 통증을 덜 느끼게 되었습니다!</blockquote><figcaption>6기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>삼두를 강화시켰더니 다쳤던 팔꿈치가 안 아파짐..</blockquote><figcaption>6기 수강생</figcaption></figure>
+      </div>
+      <p class="note">수강생 본인이 느낀 경험이며, 누구에게나 같은 효과를 약속하지 않습니다. 통증이 심하거나 오래가면 병원 진료를 먼저 받으시길 권합니다.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="g3">
+    <div class="label"><p class="gen">3기</p><p class="mono">수료 설문</p></div>
+    <div>
+      <h2 class="t rv">무작정 하던 운동이<br>전략이 됐다는 말이 많았습니다</h2>
+      <div class="quotes">
+        <figure class="rv"><blockquote>옛날엔 무식하게 와드 많이 하고 좋아하는 동작만 하면서 운동했다면, 이제는 조금 전략적으로 운동하는 방법을 느꼈고…</blockquote><figcaption>3기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>스트렝스가 꼭 내가 드는 중량의 고점이 중요한 것이 아니라, 다양한 무게나 횟수에서 내가 얼마나 이 무게를 잘 다루는지가 중요하다는 점을 느꼈습니다.</blockquote><figcaption>3기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>개인적으로 30대 중반인 데다가… 침체기를 겪고 있었는데, 꺾이고 퇴화되는 게 아니라 더 발전하고 성장할 수 있음을 몸소 체험하였기에 ‘근거 있는’ 자신감과 용기를 가지게 되었습니다!</blockquote><figcaption>3기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>운동에 대한 기본 지식이 없었는데 기초 지식도 쌓고 방향성을 잡은 듯해서 좋았습니다!! 기본자세나 폼롤러의 중요성, 신경 스트레칭 등의 리커버리 방법도 알게 돼서 좋았습니다!!</blockquote><figcaption>3기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>피알도 중요하지만 결국 꾸준히 운동 가능한지가 더 중요한 여부인 것 같아서 그 점을 신경 쓰게 되었습니다.</blockquote><figcaption>3기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>운동 전환점, 자신감 찾기, 진심으로 운동에 미친 사람.</blockquote><figcaption>3기 수강생 · 어떤 분께 추천하나요</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="g2">
+    <div class="label"><p class="gen">2기</p><p class="mono">수료 설문</p></div>
+    <div>
+      <h2 class="t rv">무게가 무섭지 않게 됐다는<br>답이 가장 많았습니다</h2>
+      <div class="quotes">
+        <figure class="rv"><blockquote>하라는 대로만 하면 무조건 달라지네요. 와드 퍼포먼스도 좋아졌고 무게도 하기 전보다 더 추가해서 할 수 있게 됐습니다.</blockquote><figcaption>2기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>스트렝스반을 하기 전엔 막연한 욕심 같은 것이 있어서, 한 번에 엄청나게 무게가 늘어나는 것은 아닐지 기대했는데요. 다치지 않고 꾸준히 성장하는 방향으로 조금 더 태도가 달라졌습니다.</blockquote><figcaption>2기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>골격근량이 늘었고, 무게를 다루는 부분에 대한 공포감이 조금 사라졌습니다. 특히 헬스 경험이 없어서 자세가 많이 안 좋았었는데, 이런 부분을 배운 점이 특히 좋았습니다.</blockquote><figcaption>2기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>예전에는 무게를 무리하게 올려서 다쳐서 운동조차 쉬는 날도 있었지만, 스트렝스 수업 이후에는 무게는 올렸지만 다치지 않고 무게도 올려서 운동할 수 있습니다.</blockquote><figcaption>2기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>개인별로 자세한 코칭을 해 주셔서 넘 좋았습니다.</blockquote><figcaption>2기 수강생</figcaption></figure>
+        <figure class="rv"><blockquote>크로스핏이 한참 재밌게 느껴지는 분께 추천합니다. 재밌기만 하다면 재밌을 만큼만 하고 있기 때문이 아닐까요. 진짜 강해지기 위해서는 스트렝스반의 괴로움을 만나야만 한다고 생각합니다!</blockquote><figcaption>2기 수강생 · 어떤 분께 추천하나요</figcaption></figure>
+      </div>
+    </div>
+  </section>
+</div>
+
+<section class="end">
+  <div class="wrap rv">
+    <p class="note" style="margin:0 0 40px">기록과 답변은 본인 동의를 받아 이름 없이 실었습니다. 답변은 맞춤법만 고쳤고, 길어서 줄인 곳은 …로 표시했습니다. 단위는 파운드(lb)이며 늘어나는 폭은 사람마다 다릅니다.</p>
+    <h2>다음 기록은<br><span>당신 차례입니다.</span></h2>
+    <div class="links">
+      <a class="btn" href="https://naver.me/xM5fbj3A" target="_blank" rel="noopener">온라인 1:1 신청 <span>→</span></a>
+      <a class="plain mono" href="index.html">← 첫 페이지로</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+// 출처: data/setrength/records-gen7.md, reviews-gen6.md (lb). [종목, 시작, 끝] 또는 [종목, null, 증가분]
+const LIFTS = {
+  g7: [
+    ["A",[["스쿼트",185,227],["벤치프레스",145,170],["데드리프트",235,290],["숄더프레스",105,117]]],
+    ["B",[["스쿼트",315,370],["벤치프레스",215,250],["데드리프트",405,420],["숄더프레스",145,172]]],
+    ["C",[["스쿼트",335,360],["벤치프레스",175,205],["데드리프트",355,415],["숄더프레스",150,165]]],
+    ["D",[["스쿼트",315,350],["벤치프레스",225,245],["데드리프트",400,465],["숄더프레스",140,157]]],
+    ["E",[["스쿼트",265,310],["벤치프레스",195,215],["데드리프트",335,365],["숄더프레스",120,140]]],
+  ],
+  g6: [
+    ["A",[["스쿼트",null,10],["벤치프레스",null,5],["데드리프트",null,10]]],
+    ["B",[["스쿼트",285,295],["벤치프레스",215,220],["데드리프트",365,420],["숄더프레스",125,125]]],
+    ["C",[["스쿼트",185,205],["벤치프레스",85,110],["데드리프트",185,220],["숄더프레스",75,85]]],
+    ["D",[["스쿼트",270,310],["벤치프레스",null,null,"215"],["데드리프트",335,365],["숄더프레스",115,140]]],
+    ["E",[["스쿼트",185,205],["벤치프레스",145,170],["데드리프트",235,282],["숄더프레스",105,117]]],
+  ],
+};
+const big3 = ls => ls.filter(([n,a,b]) => n !== "숄더프레스" && a != null && b != null);
+const total = ls => { const t = big3(ls); return t.length === 3 ? t.reduce((s,[,a,b]) => s+b-a, 0) : null; };
+console.assert(Math.abs(LIFTS.g7.reduce((s,[,ls]) => s+total(ls),0)/5 - 111.4) < .01, "7기 3대 평균이 111.4가 아님");
+console.assert([70,80,92].join() === LIFTS.g6.map(([,ls]) => total(ls)).filter(x => x != null).join(), "6기 3대 증가가 원본과 다름");
+
+document.querySelectorAll(".people").forEach(box => {
+  box.innerHTML = LIFTS[box.dataset.gen].map(([who, ls]) => {
+    const t = total(ls);
+    return `<div class="person"><h3>${who}${t != null ? `<span>3대 +${t}</span>` : ""}</h3>${ls.map(([n,a,b,raw]) => {
+      if (raw) return `<div class="lift"><span class="n">${n}</span><span class="v">${raw}</span><span class="d">–</span></div>`;
+      const d = a == null ? b : b - a;
+      return `<div class="lift"><span class="n">${n}</span><span class="v">${a == null ? "증가분만 기재" : `${a} → ${b}`}</span><span class="d${d > 0 ? " up" : ""}">${d > 0 ? "+" : "±"}${d}</span></div>`;
+    }).join("")}</div>`;
+  }).join("");
+});
+
+// 휴대폰에서는 두 명만 먼저 보이고 나머지는 "더 보기"로 펼친다(CSS가 860px 이하에서만 접음)
+document.querySelectorAll(".people").forEach(box => {
+  const rest = box.children.length - 2;
+  if (rest < 1) return;
+  box.classList.add("fold");
+  const b = document.createElement("button");
+  b.className = "morebtn"; b.type = "button"; b.setAttribute("aria-expanded", "false");
+  b.innerHTML = `${rest}명 더 보기 <span>↓</span>`;
+  b.onclick = () => { box.classList.remove("fold"); b.remove(); };
+  box.after(b);
+});
+
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add("in"); io.unobserve(e.target);
+}), {threshold:.12});
+document.querySelectorAll(".rv").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
